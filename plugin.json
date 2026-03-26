@@ -1,0 +1,13 @@
+{
+  "name": "claude-plugin-importer",
+  "description": "Discover and install Claude Code plugins in GitHub Copilot CLI, preferring direct installation and falling back to local adaptation only when needed.",
+  "version": "1.0.1",
+  "author": {
+    "name": "torosent"
+  },
+  "license": "MIT",
+  "keywords": ["claude", "plugin", "import", "marketplace", "migration", "copilot-cli"],
+  "category": "development",
+  "skills": "skills/",
+  "agents": "agents/"
+}
