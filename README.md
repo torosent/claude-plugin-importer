@@ -17,16 +17,26 @@ That means the safest path is:
 
 ## Installation
 
-Use the official installer:
-
-```bash
-copilot plugin install /Users/torosent/projects/claude-plugin-importer
-```
-
-Once this repository is published, you can also install it directly from GitHub:
+Use the official installer from GitHub:
 
 ```bash
 copilot plugin install torosent/claude-plugin-importer
+```
+
+This works from the repository root because it contains `plugin.json`, `skills/`,
+and `agents/`, so no `:path` suffix is needed.
+
+Update or remove it later with:
+
+```bash
+copilot plugin update claude-plugin-importer
+copilot plugin uninstall claude-plugin-importer
+```
+
+### Local development
+
+```bash
+copilot plugin install /Users/torosent/projects/claude-plugin-importer
 ```
 
 Or from another local checkout:
